@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+</head>
+<style>
+    body{
+        text-align: center;
+        margin-top: 290px;
+        background-color: black;
+        
+    }
+    #count{
+        font-size: 40px;
+        color: white;
+        
+    }
+    button{
+        
+        padding: 20px;
+        cursor: pointer;
+        margin: 15px;
+        border: none;
+        border-radius: 20px;
+    }
+    #increment{
+        background-color: green;
+    }
+    #decrement{
+        background-color: beige;
+    }
+    #reset{
+        background-color: red;
+    }
+</style>
+<body>
+    <div id="count">0</div>
+    <button id="increment" onclick="increment()">Increment</button>
+    <button id="decrement" onclick="decrement()">Decrement</button>
+    <button id="reset" onclick="reset()">Reset</button>
+
+
+    <script>
+        let counter = 0;
+        function increment(){
+            
+            counter++;
+            document.getElementById("count").innerText=counter;
+        }
+        function decrement(){
+            counter--;
+            document.getElementById("count").innerText=counter;
+        }
+        function reset(){
+            counter=0;
+            document.getElementById("count").innerText=counter;
+        }
+    </script>
+</body>
+</html>
